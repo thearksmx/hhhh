@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clínica Dental Sonrisa Feliz</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-tooth"></i> Clínica Dental Sonrisa Feliz</h1>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#citas">Citas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="servicios">
+      <h2>Nuestras Especialidades</h2>
+      <ul class="lista-servicios">
+        <li><i class="fas fa-braces"></i> Ortodoncia</li>
+        <li><i class="fas fa-tooth"></i> Endodoncia</li>
+        <li><i class="fas fa-user-md"></i> Cirugía Maxilofacial</li>
+        <li><i class="fas fa-teeth"></i> Periodoncia</li>
+        <li><i class="fas fa-child"></i> Odontopediatría</li>
+      </ul>
+    </section>
+
+    <section id="equipo">
+      <h2>Conoce a Nuestros Dentistas</h2>
+      <div class="grid-equipo">
+        <article class="dentista">
+          <img src="img/imagen.png" alt="Dra. Ana Pérez" />
+          <div class="dentista-info">
+            <h3>Dra. Ana Pérez</h3>
+            <p>Ortodoncia</p>
+          </div>
+        </article>
+        <article class="dentista">
+          <img src="img/imagen.png" alt="Dr. Juan Loza" />
+          <div class="dentista-info">
+            <h3>Dr. Juan Loza</h3>
+            <p>Cirugía Maxilofacial</p>
+          </div>
+        </article>
+        <article class="dentista">
+          <img src="img/imagen.png" alt="Dra. Antonela Padilla" />
+          <div class="dentista-info">
+            <h3>Dra. Antonela Padilla</h3>
+            <p>Odontopediatría</p>
+          </div>
+        </article>
+        <article class="dentista">
+          <img src="img/imagen.png" alt="Dra. Natalia Perez" />
+          <div class="dentista-info">
+            <h3>Dra. Natalia Perez</h3>
+            <p>Endodoncia</p>
+          </div>
+        </article>
+        <article class="dentista">
+          <img src="img/imagen.png" alt="Dr. Daniel Macias" />
+          <div class="dentista-info">
+            <h3>Dr. Daniel Macias</h3>
+            <p>Periodoncia</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Atención al Cliente</h2>
+      <div class="grid-contacto">
+        <div class="contacto-card">
+          <i class="fas fa-user-circle"></i>
+          <h3>contacto 2</h3>
+          <p>valwknow-github</p>
+        </div>
+        <div class="contacto-card">
+          <i class="fas fa-user-circle"></i>
+          <h3>contacto 2</h3>
+          <p>fatimatorres0809-github</p>
+        </div>
+        <div class="contacto-card">
+          <i class="fas fa-user-circle"></i>
+          <h3>Asesor 3</h3>
+          <p>@usuario_admin3</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="citas">
+      <h2>Solicitar Cita</h2>
+      <form id="citaForm" novalidate>
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel" required>
+
+        <label for="especialidad">Especialidad</label>
+        <select id="especialidad" name="especialidad" required>
+          <option value="">Seleccione...</option>
+          <option>Ortodoncia</option>
+          <option>Endodoncia</option>
+          <option>Cirugía Maxilofacial</option>
+          <option>Periodoncia</option>
+          <option>Odontopediatría</option>
+        </select>
+
+        <label for="fecha">Fecha preferida</label>
+        <input id="fecha" name="fecha" type="date" required>
+
+        <button type="submit">Enviar Solicitud</button>
+        <p id="mensaje" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Clínica Dental Sonrisa Feliz</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
